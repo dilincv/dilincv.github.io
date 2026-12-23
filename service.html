@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta name="renderer" content="webkit"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="x-dns-prefetch-control" content="on">
+    <meta http-equiv="X-UA-Compatible" content="ie-edge">
+    <title>IDV Lab</title>
+    <link rel="icon" href="img/tju.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="img/tju.ico" type="image/x-icon"/>
+	 <link rel="stylesheet" media="screen" href="css/style.css">
+	 <link rel="stylesheet" type="text/css" href="css/swiper.min.css"/>
+    <script src="js/jquery-2.1.1.min.js"></script>
+    <script src="js/common.js"></script>
+<style type="text/css">
+	.warp{
+		width: 1920px;
+		height: auto;
+		background: url("img/bj2.jpg")no-repeat center top;
+		background-size: cover;
+		overflow: hidden;
+	}
+</style>
+</head>
+<body>
+<div class="warp">
+	<div class="header">
+	     <div class="header_con">
+			 <a href="index.html">Home</a>
+			 <a href="publication.html">Publication</a>
+			 <a href="people.html">People</a>
+             <a href="award.html">Award</a>
+             <a href="service.html" class="active">Service</a>
+		 </div>
+	</div>
+
+       <div class="publication">
+
+       <div class="left" id="pub_nav">	
+			            <div class="year">
+                            <div class="bt_top" style="opacity:1.0">2027</div>
+                        </div>
+			            <div class="year">
+                            <div class="bt_top" style="opacity:1.0">2026</div>
+                        </div>
+       </div>
+
+
+	<div class="homelist" id="service_list">
+        <div class="listrow">
+			<div class="ka">
+			<img src="img/servicepics/AC_ICCV2027.jpg" class="imgs" width="360px" >
+			<div class="rowboxs">
+				<div class="bt_top">2027</div>
+				<h2>Area Chair</h2>
+				<p>IEEE/CVF International Conference on Computer Vision (<b>ICCV</b>), 2027.</p>
+				<div class="bt_bot">
+					<div class="btns">
+					<a href="https://iccv.thecvf.com/Conferences/2027"  target="_blank"><div class="btnrow">
+							<h6>Website</h6>
+							<img src="img/homeicon1.png" width="6" >
+						</div></a>
+					</div>
+				</div>
+			</div>
+		    </div>
+		</div>
+
+        <div class="listrow">
+			<div class="ka">
+			<img src="img/servicepics/SPC_AAAI2027.jpg" class="imgs" width="360px" >
+			<div class="rowboxs">
+				<div class="bt_top">2027</div>
+				<h2>Senior Program Committee Member</h2>
+				<p>AAAI Conference on Artificial Intelligence (<b>AAAI</b>), 2027.</p>
+				<div class="bt_bot">
+					<div class="btns">
+					<a href="https://aaai.org/conference/aaai/aaai-27/"  target="_blank"><div class="btnrow">
+							<h6>Website</h6>
+							<img src="img/homeicon1.png" width="6" >
+						</div></a>
+					</div>
+				</div>
+			</div>
+		    </div>
+		</div>
+
+        <div class="listrow">
+			<div class="ka">
+			<img src="img/servicepics/SPC_IJCAI2027.jpg" class="imgs" width="360px" >
+			<div class="rowboxs">
+				<div class="bt_top">2027</div>
+				<h2>Senior Program Committee Member</h2>
+				<p>International Joint Conference on Artificial Intelligence (<b>IJCAI</b>), 2027.</p>
+				<div class="bt_bot">
+					<div class="btns">
+					<a href="https://ijcai.org/"  target="_blank"><div class="btnrow">
+							<h6>Website</h6>
+							<img src="img/homeicon1.png" width="6" >
+						</div></a>
+					</div>
+				</div>
+			</div>
+		    </div>
+		</div>
+
+        <div class="listrow">
+			<div class="ka">
+			<img src="img/servicepics/AE_TIP.jpg" class="imgs" width="360px" >
+			<div class="rowboxs">
+				<div class="bt_top">2026</div>
+				<h2>Associate Editor</h2>
+				<p>IEEE Transactions on Image Processing (<b>TIP</b>), since 2026.</p>
+				<div class="bt_bot">
+					<div class="btns">
+					<a href="https://signalprocessingsociety.org/publications-resources/ieee-transactions-image-processing"  target="_blank"><div class="btnrow">
+							<h6>Journal</h6>
+							<img src="img/homeicon1.png" width="6" >
+						</div></a>
+					</div>
+				</div>
+			</div>
+		    </div>
+		</div>
+
+        <div class="listrow">
+			<div class="ka">
+			<img src="img/servicepics/SPC_IJCAI2026.jpg" class="imgs" width="360px" >
+			<div class="rowboxs">
+				<div class="bt_top">2026</div>
+				<h2>Senior Program Committee Member</h2>
+				<p>International Joint Conference on Artificial Intelligence (<b>IJCAI</b>), 2026.</p>
+				<div class="bt_bot">
+					<div class="btns">
+					<a href="https://ijcai.org/"  target="_blank"><div class="btnrow">
+							<h6>Website</h6>
+							<img src="img/homeicon1.png" width="6" >
+						</div></a>
+					</div>
+				</div>
+			</div>
+		    </div>
+		</div>
+
+	</div>
+
+	</div>
+</div>
+
+
+
+ <script>
+var initTopPosition= $('#pub_nav').offset().top;
+var initLeftPosition= $('#pub_nav').offset().left;
+$(window).scroll(function(){
+
+if($(window).scrollLeft() <= 0 && $(window).scrollTop() <= 0)
+    if($(window).scrollTop() > initTopPosition)
+        $('#pub_nav').css({'position':'fixed','top':'0px','margin-right':'0px'});
+    else
+        $('#pub_nav').css({'position':'absolute','top':initTopPosition+'px'});
+else
+    $('#pub_nav').css({'position':'relative','top':$(window).scrollTop()+'px','float':'left'});
+
+});
+</script>
+
+
+
+
+</body>
+</html>

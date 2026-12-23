@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta name="renderer" content="webkit"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="x-dns-prefetch-control" content="on">
+    <meta http-equiv="X-UA-Compatible" content="ie-edge">
+    <title>IDV Lab</title>
+    <link rel="icon" href="img/tju.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="img/tju.ico" type="image/x-icon"/>
+	 <link rel="stylesheet" media="screen" href="css/style.css">
+	 <link rel="stylesheet" type="text/css" href="css/swiper.min.css"/>
+    <script src="js/jquery-2.1.1.min.js"></script>
+    <script src="js/common.js"></script>
+<style type="text/css">
+	.warp{
+		width: 1920px;
+		height: auto;
+		background: url("img/bj2.jpg")no-repeat center top;
+		background-size: cover;
+		overflow: hidden;
+	}
+</style>
+</head>
+<body>
+<div class="warp">
+	<div class="header">
+	     <div class="header_con">
+			 <a href="index.html">Home</a>
+			 <a href="publication.html">Publication</a>
+			 <a href="people.html">People</a>
+             <a href="award.html" class="active">Award</a>
+             <a href="service.html">Service</a>
+		 </div>
+	</div>
+
+       <div class="publication">
+
+       <div class="left" id="pub_nav">	
+			            <div class="year">
+                            <div class="bt_top" style="opacity:1.0">2026</div>
+                        </div>
+			            <div class="year">
+                            <div class="bt_top" style="opacity:1.0">2025</div>
+                        </div>
+       </div>
+
+
+	<div class="homelist" id="award_list">
+        <div class="listrow">
+			<div class="ka">
+			<img src="img/awardpics/HDT_MM2026.jpg" class="imgs" width="360px" >
+			<div class="rowboxs">
+				<div class="bt_top">2026</div>
+				<h2>ACM Multimedia 2026 Outstanding Paper Award</h2>
+				<p><i>Hierarchical Dual-Teacher Distillation for Spatial Reasoning of MLLM-Based Agents in Embodied Tasks</i></p>
+				<p>Yaxuan Liu, Ruonan Liu, Jixian He, <b>Di Lin</b>.</p>
+				<div class="bt_bot">
+					<div class="btns">
+					<a href="https://doi.org/10.1145/3767308.3835665"  target="_blank"><div class="btnrow">
+							<h6>Paper</h6>
+							<img src="img/homeicon1.png" width="6" >
+						</div></a>
+					</div>
+				</div>
+			</div>
+		    </div>
+		</div>
+
+        <div class="listrow">
+			<div class="ka">
+			<img src="img/awardpics/PhysGCN_IROS2025_CogRob.jpg" class="imgs" width="360px" >
+			<div class="rowboxs">
+				<div class="bt_top">2025</div>
+				<h2>IROS 2025 Best Paper Award on Cognitive Robotics (Finalist)</h2>
+				<p><i>PhysGCN-DL: Physics-Informed Graph Convolutional Networks with Diversity-Aware Loss Optimization for Multimodal Pedestrian Trajectory Prediction</i></p>
+				<p>Zihan Jiang, Ruonan Liu, Yibo Zhou, Haibo Lu, Boyuan Yang, <b>Di Lin</b>, Weidong Zhang.</p>
+				<p>Sponsored by KROS, IROS 2025, Hangzhou, China.</p>
+				<div class="bt_bot">
+					<div class="btns">
+					<a href="https://doi.org/10.1109/IROS60139.2025.11246407"  target="_blank"><div class="btnrow">
+							<h6>Paper</h6>
+							<img src="img/homeicon1.png" width="6" >
+						</div></a>
+					</div>
+				</div>
+			</div>
+		    </div>
+		</div>
+
+        <div class="listrow">
+			<div class="ka">
+			<img src="img/awardpics/PhysGCN_IROS2025_App.jpg" class="imgs" width="360px" >
+			<div class="rowboxs">
+				<div class="bt_top">2025</div>
+				<h2>IROS 2025 Best Application Paper Award (Finalist)</h2>
+				<p><i>PhysGCN-DL: Physics-Informed Graph Convolutional Networks with Diversity-Aware Loss Optimization for Multimodal Pedestrian Trajectory Prediction</i></p>
+				<p>Zihan Jiang, Ruonan Liu, Yibo Zhou, Haibo Lu, Boyuan Yang, <b>Di Lin</b>, Weidong Zhang.</p>
+				<p>Sponsored by ICROS, IROS 2025, Hangzhou, China.</p>
+				<div class="bt_bot">
+					<div class="btns">
+					<a href="https://doi.org/10.1109/IROS60139.2025.11246407"  target="_blank"><div class="btnrow">
+							<h6>Paper</h6>
+							<img src="img/homeicon1.png" width="6" >
+						</div></a>
+					</div>
+				</div>
+			</div>
+		    </div>
+		</div>
+
+	</div>
+
+	</div>
+</div>
+
+
+
+ <script>
+var initTopPosition= $('#pub_nav').offset().top;
+var initLeftPosition= $('#pub_nav').offset().left;
+$(window).scroll(function(){
+
+if($(window).scrollLeft() <= 0 && $(window).scrollTop() <= 0)
+    if($(window).scrollTop() > initTopPosition)
+        $('#pub_nav').css({'position':'fixed','top':'0px','margin-right':'0px'});
+    else
+        $('#pub_nav').css({'position':'absolute','top':initTopPosition+'px'});
+else
+    $('#pub_nav').css({'position':'relative','top':$(window).scrollTop()+'px','float':'left'});
+
+});
+</script>
+
+
+
+
+</body>
+</html>
