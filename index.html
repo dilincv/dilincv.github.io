@@ -359,6 +359,21 @@ var mySwiper = new Swiper('.swiper-container', {
 <script async data-id="101516485" src="//static.getclicky.com/js"></script>
 <noscript><p><img alt="Clicky" width="1" height="1" src="//in.getclicky.com/101516485ns.gif" /></p></noscript>
 
+<script>
+(function () {
+  var WORKER_URL = "https://idv-site-log.ande-lin1988.workers.dev";
+  try {
+    if (!/^https?:$/.test(location.protocol)) return;
+    if (location.hostname !== "dilincv.github.io" && location.hostname !== "www.dilincv.github.io") return;
+    var payload = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(WORKER_URL + "/hit", new Blob([payload], { type: "text/plain" }));
+    } else {
+      new Image().src = WORKER_URL + "/hit?d=" + encodeURIComponent(payload);
+    }
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
 
